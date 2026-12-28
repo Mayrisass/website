@@ -1,5 +1,7 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/9f7ff3f3-0968-4328-97a7-92ac9b2023b6/c1930f1c-8f2e-4345-9239-a1dead4e8962/
+  remote: https://patch.socket.dev/patch-registry/gem/9e4dc245-7937-4318-a35a-db89860fccba/5a248436-f0e7-4f45-8481-efda54edb6e3/
   specs:
     activesupport (4.2.10)
       i18n (~> 0.7)
@@ -243,6 +245,8 @@ PLATFORMS
 
 DEPENDENCIES
   github-pages
+  kramdown (= 1.17.0)!
+  nokogiri (= 1.10.1)!
 
 BUNDLED WITH
    2.0.1
